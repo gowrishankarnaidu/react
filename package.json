@@ -1,0 +1,8 @@
+{
+  "name": "react-workspace-root",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix my-react-app run dev",
+    "start": "npm --prefix my-react-app start"
+  }
+}
